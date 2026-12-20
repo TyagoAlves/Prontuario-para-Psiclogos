@@ -66,7 +66,11 @@ Além da organização dos atendimentos, o sistema contempla recursos para geren
 
 Acesse a aplicação:
 
-**[psipront.vercel.app](https://psipront.vercel.app/)**
+**[psipront.vercel.app](https://psipront.vercel.app/)** · Página no portal: **[tyagoalves.github.io/projetos/prontuario-para-psicologos](https://tyagoalves.github.io/projetos/prontuario-para-psicologos/)**
+
+![Painel principal do Prontuário Psicológico com dados fictícios](screenshots/painel.png)
+
+> Captura gerada com dados 100% fictícios em ambiente local no navegador. Na demo, clique em **Cadastrar-se** para criar um perfil fictício e explorar o painel.
 
 ## Executando localmente
 
